@@ -2,7 +2,7 @@
 
 A mod for Cities: Skylines 1 that selects, moves, copies and paints what stands in a city. Drag a house to another street, copy a whole junction, pick any prop to build more of it, or give it a color of its own.
 
-![Select](picture.png)
+![Select](workshop/PreviewImage.png)
 
 ## What is here
 
@@ -13,6 +13,10 @@ This is the source code of version 0.9.5.
 | `src/Select` | The mod, in C# 3 |
 | `src/MoveItLink` | The part that talks with Move It. It lies inside the mod, and is only loaded when Move It is on |
 | `src/MoveIt` | A small file with the names that other mods look for in Move It. It also lies inside the mod, and is only loaded when Move It is off |
+| `tests` | What checks the mod, run by `test.ps1`. `tests/bench` plays it in Unity and needs more than the game |
+| `workshop` | The picture and the text about what is new for the Workshop page. `WORKSHOP.txt` has the text of the page |
+
+[MOVEIT.md](MOVEIT.md) tells what other mods use in Move It, and how this one answers them.
 
 Good places to start: `Controller.cs` ties the parts together, `MoveTool.cs` is the mouse and the keys, `Steps.cs` is undo, `Blueprint.cs` is what is copied, and `Text.cs` has the words the player reads.
 

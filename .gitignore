@@ -1,1 +1,5 @@
 bin/
+__pycache__/
+# Notes for the author
+NOTES.md
+workshop/source-code.txt

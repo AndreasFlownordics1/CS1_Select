@@ -1,0 +1,70 @@
+Title
+-----
+Select
+
+Description (everything below this line, in the Workshop's own markup)
+-----
+[h1]Select, move, copy and paint what stands in your city[/h1]
+
+Drag a house to another street. Copy a whole junction, with its trees and traffic rules. Click any prop to build one more, or give it a color of its own.
+
+This is the first version here. Most of it has been tried with the game's own code outside the game, and not in many real cities yet. Save your city under a new name before you change a lot.
+
+[h1]Why this, and not Move It, Prop Painter and Picker?[/h1]
+Those three are good mods, and this one is built on their ideas. But moving, painting and picking are often the same job, and here they are one mod. This is what you get from it:
+[list]
+[*][b]One window and one undo.[/b] Move a house, paint a lamp, delete a road, and take it all back with the same Ctrl + Z. The window lists your last changes, and a click goes back to any of them.
+[*][b]Deleted things come back with their details.[/b] A building gets its name, level and color again. A road gets its street name, zones and traffic lights.
+[*][b]Roads keep their shape.[/b] A straight road stays straight when you move it together with just one of its ends, and a curved ramp rises evenly all the way around the bend.
+[*][b]Nodes join when you drag them.[/b] Pull the end of one road onto another, and they become one. In Move It that only works with copies.
+[*][b]Colors go along.[/b] Copy a painted prop, save it in a file or pick it to build more, and it keeps its color.
+[/list]
+Are you happy with Move It? Then keep it. Both can be on at the same time, and you still get the colors and the picking from here.
+
+[h1]Do you come from the old mods?[/h1]
+Unsubscribe from Prop Painter: Revisited and Picker. The colors Prop Painter saved in your city are read here. This mod also does most of what Move It does, with the same arrow keys and the same folder for saved selections. Unsubscribe from Move It too, unless another mod you use needs it, and start the game again. If you keep Move It, both work side by side. Move It then has the key M, and you move things here with Ctrl + Shift + M.
+
+[h1]How to begin[/h1]
+[list]
+[*]Press Ctrl + Shift + S, or the button on the screen, to open the window.
+[*]Press M. Drag something to move it, or drag on open land to select many. The right button turns.
+[*]Shift adds to what is selected, and Alt takes away.
+[*]Ctrl + C hangs a copy under the mouse. Click to place it, or press Ctrl + V.
+[*]The arrow keys move, Page Up and Page Down lift, and Delete removes.
+[*]Ctrl + Shift + X picks something from the city, so you can build one more right away.
+[*]Hold U to look underground.
+[*]Ctrl + Z takes back what you did, and Ctrl + Y does it again.
+[/list]
+
+[h1]What you can do[/h1]
+[list]
+[*]Select buildings, props, decals, trees, roads and nodes, and turn off the kinds you don't want to catch.
+[*]Move, turn, lift, copy and delete them, many at a time.
+[*]Let things snap to roads, lines and squares, and join two nodes into one.
+[*]Give things the same height or direction, put them on the ground, in a straight line or on an even slope, or mirror them in a road.
+[*]Save a selection in a file and use it in another city. Files from Move It are in the list too.
+[*]Give props and decals a color of their own. Open the window, click a prop, drag the sliders and see it change at once. Ctrl + C and Ctrl + V take the color over to another prop. Some assets have no part that takes a color, and the window tells you.
+[*]Settings from other mods, such as traffic rules and road markings, go along with a copy when those mods support Move It.
+[*]Things made with CS1_ProceduralObjects can be selected and moved together with the rest.
+[/list]
+
+[h1]Good to know[/h1]
+[list]
+[*]It needs Harmony to show the colors. Without it everything else works, and the colors stay in the city.
+[*]Not everything from Move It is here. A copied road put on the middle of another road does not cut it in two, and the old Procedural Objects is not supported.
+[*]Prop Anarchy needs Extended Managers Library, which keeps the props in a list of its own. With it, props and decals are left alone here, and the window tells you why. Everything else works.
+[*]Undo goes back up to 100 steps, until you close the city. A building that comes back gets its name, level and color again, but not the people and goods that were in it.
+[*]Only use saved selections from people you trust. Other mods read their own part of such a file.
+[*]Things from Procedural Objects are not saved in a file.
+[*]If you turn the mod off and on again while a city is open, load the city again.
+[*]You can change the shortcuts in the options.
+[/list]
+
+[h1]If something goes wrong[/h1]
+Write what you did and what happened. The game's log, output_log.txt in the folder Cities_Data, has lines with [CS1_Select] in them. Copy only those, and the lines right below them that begin with "at". Other lines can have codes for your login in them.
+If you want help, or you have an idea, write on [url=https://discord.gg/kJfGfsczhc]Discord[/url].
+
+[h1]Thanks[/h1]
+The ideas come from [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021]Move It[/url] by Quboid and SamsamTS, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2685506044]Prop Painter: Revisited[/url] by Quistar and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2172488844]Picker[/url] by Quboid. Parts that follow the rules of Move It are used under its MIT license, which is in THIRD-PARTY.txt. The windows here are new.
+
+Source Code: https://github.com/AndreasFlownordics1/CS1_Select
